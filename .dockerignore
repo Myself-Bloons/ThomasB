@@ -1,0 +1,15 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.github/
+.gitignore
+.dockerignore
+.idea/
+.vscode/
+docs/screenshot_*.png
+*.log
+.pytest_cache/

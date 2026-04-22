@@ -1,0 +1,92 @@
+{
+  "ia_data": {
+    "nom": "IA & Data Science",
+    "emoji": "🤖",
+    "couleur": "#8B5CF6",
+    "description": "Intelligence artificielle, machine learning, data science, deep learning, LLM. Métiers ultra-porteurs avec plan France 2030 qui vise 100 000 spécialistes IA formés d'ici 2030.",
+    "image_url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&auto=format&fit=crop",
+    "tension_bmo_2026": 49.5,
+    "est_metier_avenir": true
+  },
+  "cybersecurite": {
+    "nom": "Cybersécurité",
+    "emoji": "🔒",
+    "couleur": "#EF4444",
+    "description": "Protection des systèmes d'information, pentest, SOC, DevSecOps, conformité. L'un des secteurs les plus tendus du marché français (+49% de projets jugés difficiles en 2026).",
+    "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&auto=format&fit=crop",
+    "tension_bmo_2026": 52.0,
+    "est_metier_avenir": true
+  },
+  "dev_web_mobile": {
+    "nom": "Développement Web & Mobile",
+    "emoji": "💻",
+    "couleur": "#3B82F6",
+    "description": "Développeurs fullstack, frontend, backend, React, Node, Python, Go, applications mobiles iOS/Android. Pilier du numérique mais en légère maturation.",
+    "image_url": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&auto=format&fit=crop",
+    "tension_bmo_2026": 43.0,
+    "est_metier_avenir": true
+  },
+  "cloud_devops": {
+    "nom": "Cloud & DevOps",
+    "emoji": "☁️",
+    "couleur": "#06B6D4",
+    "description": "AWS, Azure, GCP, Kubernetes, Terraform, SRE, MLOps. Infrastructures de l'IA et de la transformation numérique. Forte croissance.",
+    "image_url": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800&auto=format&fit=crop",
+    "tension_bmo_2026": 47.0,
+    "est_metier_avenir": true
+  },
+  "marketing_digital": {
+    "nom": "Marketing Digital",
+    "emoji": "📈",
+    "couleur": "#F59E0B",
+    "description": "SEO, SEA, growth hacking, data marketing, CRM, marketing automation, IA générative appliquée au marketing.",
+    "image_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop",
+    "tension_bmo_2026": 35.0,
+    "est_metier_avenir": true
+  },
+  "langues": {
+    "nom": "Langues",
+    "emoji": "🗣️",
+    "couleur": "#10B981",
+    "description": "Anglais professionnel (TOEIC, Linguaskill), espagnol, allemand, chinois. La catégorie historiquement la plus consommée du CPF.",
+    "image_url": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=800&auto=format&fit=crop",
+    "tension_bmo_2026": 20.0,
+    "est_metier_avenir": false
+  },
+  "design_ux": {
+    "nom": "Design & UX",
+    "emoji": "🎨",
+    "couleur": "#EC4899",
+    "description": "UX/UI design, graphisme, motion design, Figma, Adobe Creative Suite. Domaine créatif en mutation avec l'IA générative.",
+    "image_url": "https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800&auto=format&fit=crop",
+    "tension_bmo_2026": 30.0,
+    "est_metier_avenir": true
+  },
+  "metiers_manuels": {
+    "nom": "Métiers Manuels & Bâtiment",
+    "emoji": "🧰",
+    "couleur": "#A16207",
+    "description": "Électricien, plombier, menuisier, couvreur, maçon. Pénurie chronique de main d'œuvre qualifiée, très résilients à l'automatisation.",
+    "image_url": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&auto=format&fit=crop",
+    "tension_bmo_2026": 61.0,
+    "est_metier_avenir": true
+  },
+  "sante_social": {
+    "nom": "Santé & Social",
+    "emoji": "🏥",
+    "couleur": "#DC2626",
+    "description": "Aide-soignant, auxiliaire de vie, infirmier, assistant médical. Secteur prioritaire avec pénurie majeure, non délocalisable.",
+    "image_url": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&auto=format&fit=crop",
+    "tension_bmo_2026": 68.0,
+    "est_metier_avenir": true
+  },
+  "permis_entreprise": {
+    "nom": "Permis & Création d'entreprise",
+    "emoji": "🚗",
+    "couleur": "#6B7280",
+    "description": "Permis B/C, bilan de compétences, VAE, formation à la création d'entreprise. Catégories éligibles CPF aux règles spécifiques depuis 2026.",
+    "image_url": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&auto=format&fit=crop",
+    "tension_bmo_2026": 0.0,
+    "est_metier_avenir": false
+  }
+}

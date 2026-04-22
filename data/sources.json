@@ -1,0 +1,93 @@
+{
+  "date_derniere_maj": "2026-04-22",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "nom": "BMO France Travail 2026",
+      "type": "rapport",
+      "description": "Enquête Besoins en Main d'Œuvre 2026 : 2,3 millions d'intentions de recrutement, 43,8% de projets difficiles.",
+      "url": "https://www.francetravail.org/accueil/actualites/2026/enquete-bmo-2026-france-travail-deploie-sa-strategie-sectorielle-face-a-pres-de-2-3-millions-de-projets-de-recrutement.html"
+    },
+    {
+      "nom": "Catalogue Mon Compte Formation",
+      "type": "api_opendata",
+      "description": "Dataset quotidien complet des formations CPF (Caisse des Dépôts).",
+      "url": "https://opendata.caissedesdepots.fr/explore/dataset/moncompteformation_catalogueformation/",
+      "endpoint_api": "https://opendata.caissedesdepots.fr/api/explore/v2.1/catalog/datasets/moncompteformation_catalogueformation/records"
+    },
+    {
+      "nom": "France Compétences - RNCP & RS",
+      "type": "registre_officiel",
+      "description": "Répertoires officiels des certifications professionnelles reconnues par l'État.",
+      "url": "https://www.francecompetences.fr/"
+    },
+    {
+      "nom": "France 2030 - Stratégie nationale IA",
+      "type": "rapport_gouvernement",
+      "description": "Plan de 2,5 Md€ dont 360 M€ pour les IA-Clusters. Objectif : 100 000 spécialistes IA formés d'ici 2030.",
+      "url": "https://www.enseignementsup-recherche.gouv.fr/fr/france-2030-l-ia-comme-un-accelerateur-et-un-differentiateur-d-innovation-96213"
+    },
+    {
+      "nom": "France Travail - Métiers de demain",
+      "type": "rapport",
+      "description": "Analyse prospective des métiers à l'horizon 2030.",
+      "url": "https://www.francetravail.fr/actualites/le-dossier/les-metiers-de-demain.html"
+    },
+    {
+      "nom": "France Stratégie - Les métiers en 2030",
+      "type": "rapport",
+      "description": "Rapport conjoint France Stratégie / Dares : +115 000 ingénieurs IT d'ici 2030 (+26%).",
+      "url": "https://www.strategie.gouv.fr/publications/metiers-2030"
+    },
+    {
+      "nom": "Loi de finances 2026 - CPF",
+      "type": "legislation",
+      "description": "Nouvelles règles depuis le 20 février 2026 : plafonnement et conditions d'éligibilité.",
+      "url": "https://www.moncompteformation.gouv.fr/espace-public/de-nouvelles-regles-pour-mobiliser-votre-cpf"
+    },
+    {
+      "nom": "AI Act européen",
+      "type": "legislation_europeenne",
+      "description": "Règlement européen sur l'IA, en vigueur depuis août 2024, avec obligations progressives.",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    }
+  ],
+  "insights_cles_2026": [
+    {
+      "titre": "L'IA, priorité nationale",
+      "chiffre": "100 000",
+      "unite": "spécialistes IA à former d'ici 2030",
+      "source": "France 2030"
+    },
+    {
+      "titre": "Tension du numérique",
+      "chiffre": "49,5%",
+      "unite": "des recrutements numériques jugés difficiles",
+      "source": "BMO France Travail 2026"
+    },
+    {
+      "titre": "Projets de recrutement",
+      "chiffre": "2,3M",
+      "unite": "d'intentions en 2026",
+      "source": "BMO France Travail 2026"
+    },
+    {
+      "titre": "Postes IT créés d'ici 2030",
+      "chiffre": "+115 000",
+      "unite": "postes (+26%)",
+      "source": "France Stratégie / Dares"
+    },
+    {
+      "titre": "Investissement France 2030 IA",
+      "chiffre": "2,5 Md€",
+      "unite": "dont 360 M€ pour IA-Clusters",
+      "source": "France 2030"
+    },
+    {
+      "titre": "Certifications CPF éligibles",
+      "chiffre": "+8 500",
+      "unite": "en 2026",
+      "source": "Caisse des Dépôts"
+    }
+  ]
+}

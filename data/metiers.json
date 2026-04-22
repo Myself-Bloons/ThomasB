@@ -1,0 +1,665 @@
+{
+  "machine_learning_engineer": {
+    "nom": "Machine Learning Engineer",
+    "categorie": "ia_data",
+    "emoji": "🤖",
+    "description": "Conçoit, entraîne et déploie en production des modèles de machine learning. Interface entre data science et ingénierie logicielle. L'un des rôles les plus recherchés de la tech en 2026.",
+    "salaire_min": 55000,
+    "salaire_max": 90000,
+    "competences_cles": ["Python", "TensorFlow/PyTorch", "MLOps", "Cloud (AWS/GCP)", "Kubernetes", "SQL"],
+    "scoring": {
+      "croissance_2030": 98,
+      "tension_recrutement": 92,
+      "remuneration": 88,
+      "resilience_automatisation": 90,
+      "pertinence_ia_numerique": 100,
+      "reconnaissance_certification": 95
+    }
+  },
+  "data_scientist": {
+    "nom": "Data Scientist",
+    "categorie": "ia_data",
+    "emoji": "📊",
+    "description": "Extrait de la valeur des données via statistiques, ML et visualisation. Produit des modèles prédictifs pour les décisions business. Recrutement tendu et dispersé dans tous les secteurs.",
+    "salaire_min": 48000,
+    "salaire_max": 85000,
+    "competences_cles": ["Python", "R", "Statistics", "ML", "SQL", "Data Visualization", "Storytelling"],
+    "scoring": {
+      "croissance_2030": 95,
+      "tension_recrutement": 88,
+      "remuneration": 85,
+      "resilience_automatisation": 82,
+      "pertinence_ia_numerique": 98,
+      "reconnaissance_certification": 92
+    }
+  },
+  "data_analyst": {
+    "nom": "Data Analyst",
+    "categorie": "ia_data",
+    "emoji": "📉",
+    "description": "Transforme les données en insights actionnables via dashboards et reporting. Point d'entrée le plus accessible vers les métiers de la data.",
+    "salaire_min": 35000,
+    "salaire_max": 60000,
+    "competences_cles": ["SQL", "Python/R", "Power BI/Tableau", "Excel", "Statistics"],
+    "scoring": {
+      "croissance_2030": 85,
+      "tension_recrutement": 82,
+      "remuneration": 65,
+      "resilience_automatisation": 70,
+      "pertinence_ia_numerique": 85,
+      "reconnaissance_certification": 85
+    }
+  },
+  "data_engineer": {
+    "nom": "Data Engineer",
+    "categorie": "ia_data",
+    "emoji": "🔧",
+    "description": "Construit et maintient les pipelines de données qui alimentent l'IA. Rôle critique, souvent moins visible mais indispensable - pénurie majeure.",
+    "salaire_min": 50000,
+    "salaire_max": 85000,
+    "competences_cles": ["Python", "SQL", "Spark", "Airflow", "dbt", "Cloud (Snowflake/BigQuery)"],
+    "scoring": {
+      "croissance_2030": 92,
+      "tension_recrutement": 93,
+      "remuneration": 85,
+      "resilience_automatisation": 88,
+      "pertinence_ia_numerique": 90,
+      "reconnaissance_certification": 88
+    }
+  },
+  "mlops_engineer": {
+    "nom": "MLOps Engineer",
+    "categorie": "ia_data",
+    "emoji": "⚙️",
+    "description": "Spécialiste du déploiement et du monitoring des modèles ML en production. Rôle émergent et ultra-stratégique en 2026.",
+    "salaire_min": 60000,
+    "salaire_max": 95000,
+    "competences_cles": ["Kubernetes", "Docker", "MLflow", "Kubeflow", "CI/CD", "Terraform"],
+    "scoring": {
+      "croissance_2030": 97,
+      "tension_recrutement": 95,
+      "remuneration": 90,
+      "resilience_automatisation": 92,
+      "pertinence_ia_numerique": 98,
+      "reconnaissance_certification": 85
+    }
+  },
+  "prompt_engineer": {
+    "nom": "Prompt Engineer",
+    "categorie": "ia_data",
+    "emoji": "💬",
+    "description": "Optimise les interactions avec les LLM (GPT, Claude, Gemini, Mistral) pour en tirer la valeur maximale. Métier né en 2023, en pleine structuration.",
+    "salaire_min": 45000,
+    "salaire_max": 110000,
+    "competences_cles": ["LLMs", "Chain-of-thought", "RAG", "Fine-tuning", "AI Ethics", "Python"],
+    "scoring": {
+      "croissance_2030": 90,
+      "tension_recrutement": 80,
+      "remuneration": 78,
+      "resilience_automatisation": 75,
+      "pertinence_ia_numerique": 100,
+      "reconnaissance_certification": 72
+    }
+  },
+  "rag_engineer": {
+    "nom": "RAG / LLM Engineer",
+    "categorie": "ia_data",
+    "emoji": "🧠",
+    "description": "Conçoit des systèmes IA combinant LLM + recherche sémantique + bases de connaissances d'entreprise. Rôle d'expert émergent en 2025-2026.",
+    "salaire_min": 65000,
+    "salaire_max": 120000,
+    "competences_cles": ["LLMs", "Vector DB (Pinecone/Weaviate)", "LangChain", "Fine-tuning", "Embeddings"],
+    "scoring": {
+      "croissance_2030": 100,
+      "tension_recrutement": 98,
+      "remuneration": 92,
+      "resilience_automatisation": 88,
+      "pertinence_ia_numerique": 100,
+      "reconnaissance_certification": 70
+    }
+  },
+  "nlp_engineer": {
+    "nom": "NLP Engineer",
+    "categorie": "ia_data",
+    "emoji": "🗨️",
+    "description": "Spécialiste du traitement automatique du langage : transformers, classification, NER, résumé. Boom grâce aux LLM.",
+    "salaire_min": 55000,
+    "salaire_max": 95000,
+    "competences_cles": ["Transformers", "BERT/GPT", "spaCy", "Hugging Face", "Python", "Deep Learning"],
+    "scoring": {
+      "croissance_2030": 93,
+      "tension_recrutement": 87,
+      "remuneration": 87,
+      "resilience_automatisation": 85,
+      "pertinence_ia_numerique": 100,
+      "reconnaissance_certification": 85
+    }
+  },
+  "computer_vision_engineer": {
+    "nom": "Computer Vision Engineer",
+    "categorie": "ia_data",
+    "emoji": "👁️",
+    "description": "Développe les systèmes de vision par ordinateur : détection, segmentation, reconnaissance. Clé pour l'industrie, l'automobile, la santé.",
+    "salaire_min": 55000,
+    "salaire_max": 95000,
+    "competences_cles": ["OpenCV", "PyTorch", "YOLO", "CNN", "3D Vision"],
+    "scoring": {
+      "croissance_2030": 88,
+      "tension_recrutement": 85,
+      "remuneration": 85,
+      "resilience_automatisation": 85,
+      "pertinence_ia_numerique": 95,
+      "reconnaissance_certification": 85
+    }
+  },
+  "ai_product_manager": {
+    "nom": "AI Product Manager",
+    "categorie": "ia_data",
+    "emoji": "🎯",
+    "description": "Pilote le cycle de vie de produits intégrant de l'IA. Traduit besoins métier et contraintes techniques. Profil hybride très recherché.",
+    "salaire_min": 60000,
+    "salaire_max": 110000,
+    "competences_cles": ["Product Strategy", "ML Literacy", "Data", "UX", "AI Ethics", "Agile"],
+    "scoring": {
+      "croissance_2030": 92,
+      "tension_recrutement": 85,
+      "remuneration": 90,
+      "resilience_automatisation": 92,
+      "pertinence_ia_numerique": 95,
+      "reconnaissance_certification": 78
+    }
+  },
+  "ai_ethics_officer": {
+    "nom": "AI Ethics & Compliance Officer",
+    "categorie": "ia_data",
+    "emoji": "⚖️",
+    "description": "Garantit la conformité des systèmes IA au RGPD et à l'AI Act européen. Profil hybride juridique/technique en forte demande depuis 2024.",
+    "salaire_min": 55000,
+    "salaire_max": 100000,
+    "competences_cles": ["AI Act", "RGPD", "Governance", "Bias detection", "Audit IA"],
+    "scoring": {
+      "croissance_2030": 88,
+      "tension_recrutement": 80,
+      "remuneration": 82,
+      "resilience_automatisation": 95,
+      "pertinence_ia_numerique": 95,
+      "reconnaissance_certification": 80
+    }
+  },
+  "deep_learning_researcher": {
+    "nom": "Deep Learning Researcher",
+    "categorie": "ia_data",
+    "emoji": "🔬",
+    "description": "Recherche et développe des architectures de réseaux de neurones. Rôle élitiste (PhD + publications), à la pointe.",
+    "salaire_min": 70000,
+    "salaire_max": 180000,
+    "competences_cles": ["PyTorch", "Research", "Papers", "CUDA", "Mathématiques avancées"],
+    "scoring": {
+      "croissance_2030": 95,
+      "tension_recrutement": 90,
+      "remuneration": 95,
+      "resilience_automatisation": 98,
+      "pertinence_ia_numerique": 100,
+      "reconnaissance_certification": 75
+    }
+  },
+  "ia_generative_specialist": {
+    "nom": "Spécialiste IA Générative",
+    "categorie": "ia_data",
+    "emoji": "✨",
+    "description": "Conçoit des solutions de génération de contenu (texte, image, vidéo, code) à l'aide de modèles génératifs. Métier explosif depuis 2023.",
+    "salaire_min": 50000,
+    "salaire_max": 100000,
+    "competences_cles": ["Stable Diffusion", "GPT/Claude", "Fine-tuning", "Diffusion models", "APIs LLM"],
+    "scoring": {
+      "croissance_2030": 95,
+      "tension_recrutement": 88,
+      "remuneration": 80,
+      "resilience_automatisation": 80,
+      "pertinence_ia_numerique": 100,
+      "reconnaissance_certification": 72
+    }
+  },
+  "chef_projet_ia": {
+    "nom": "Chef de Projet IA",
+    "categorie": "ia_data",
+    "emoji": "📋",
+    "description": "Pilote des projets IA de bout en bout, de la cadrage au déploiement. Interface entre métier, data et IT. Certifié RNCP36129.",
+    "salaire_min": 50000,
+    "salaire_max": 85000,
+    "competences_cles": ["Gestion de projet", "ML Understanding", "Agile", "Data strategy", "Stakeholder mgmt"],
+    "scoring": {
+      "croissance_2030": 88,
+      "tension_recrutement": 82,
+      "remuneration": 80,
+      "resilience_automatisation": 88,
+      "pertinence_ia_numerique": 90,
+      "reconnaissance_certification": 92
+    }
+  },
+  "business_intelligence_analyst": {
+    "nom": "Business Intelligence Analyst",
+    "categorie": "ia_data",
+    "emoji": "📊",
+    "description": "Transforme données d'entreprise en tableaux de bord décisionnels. Rôle mature mais toujours recherché, notamment avec IA augmentée.",
+    "salaire_min": 38000,
+    "salaire_max": 65000,
+    "competences_cles": ["Power BI", "Tableau", "SQL", "DAX", "Data modeling"],
+    "scoring": {
+      "croissance_2030": 72,
+      "tension_recrutement": 75,
+      "remuneration": 65,
+      "resilience_automatisation": 65,
+      "pertinence_ia_numerique": 80,
+      "reconnaissance_certification": 85
+    }
+  },
+  "pentester": {
+    "nom": "Pentester (Testeur d'intrusion)",
+    "categorie": "cybersecurite",
+    "emoji": "🕵️",
+    "description": "Évalue la sécurité de systèmes via des attaques simulées. Profil pénurique, boosté par la croissance des menaces et de la réglementation.",
+    "salaire_min": 45000,
+    "salaire_max": 85000,
+    "competences_cles": ["Kali Linux", "Burp Suite", "OWASP", "Exploits", "CTF", "Scripting"],
+    "scoring": {
+      "croissance_2030": 92,
+      "tension_recrutement": 95,
+      "remuneration": 82,
+      "resilience_automatisation": 95,
+      "pertinence_ia_numerique": 75,
+      "reconnaissance_certification": 90
+    }
+  },
+  "analyste_soc": {
+    "nom": "Analyste SOC",
+    "categorie": "cybersecurite",
+    "emoji": "📡",
+    "description": "Surveille et répond aux incidents de sécurité en temps réel dans un Security Operations Center. Pilier des équipes cyber.",
+    "salaire_min": 38000,
+    "salaire_max": 65000,
+    "competences_cles": ["SIEM (Splunk/QRadar)", "IDS/IPS", "Threat Intelligence", "Incident Response"],
+    "scoring": {
+      "croissance_2030": 88,
+      "tension_recrutement": 92,
+      "remuneration": 70,
+      "resilience_automatisation": 80,
+      "pertinence_ia_numerique": 78,
+      "reconnaissance_certification": 88
+    }
+  },
+  "architecte_securite": {
+    "nom": "Architecte Sécurité",
+    "categorie": "cybersecurite",
+    "emoji": "🏰",
+    "description": "Conçoit les architectures sécurisées des SI d'entreprise. Rôle sénior très recherché, tension extrême.",
+    "salaire_min": 65000,
+    "salaire_max": 120000,
+    "competences_cles": ["Zero Trust", "IAM", "Cloud security", "ISO 27001", "NIST"],
+    "scoring": {
+      "croissance_2030": 90,
+      "tension_recrutement": 96,
+      "remuneration": 92,
+      "resilience_automatisation": 95,
+      "pertinence_ia_numerique": 80,
+      "reconnaissance_certification": 88
+    }
+  },
+  "devsecops": {
+    "nom": "DevSecOps Engineer",
+    "categorie": "cybersecurite",
+    "emoji": "🛡️",
+    "description": "Intègre la sécurité dans les pipelines CI/CD. Fusion entre développement, sécurité et opérations. Très demandé.",
+    "salaire_min": 55000,
+    "salaire_max": 95000,
+    "competences_cles": ["Kubernetes security", "SAST/DAST", "CI/CD", "IaC security"],
+    "scoring": {
+      "croissance_2030": 92,
+      "tension_recrutement": 93,
+      "remuneration": 85,
+      "resilience_automatisation": 90,
+      "pertinence_ia_numerique": 85,
+      "reconnaissance_certification": 85
+    }
+  },
+  "rssi": {
+    "nom": "RSSI (Responsable Sécurité SI)",
+    "categorie": "cybersecurite",
+    "emoji": "👔",
+    "description": "Dirige la stratégie cyber d'une organisation. Rôle de direction incontournable, renforcé par NIS2 et DORA.",
+    "salaire_min": 80000,
+    "salaire_max": 160000,
+    "competences_cles": ["Gouvernance", "NIS2/DORA", "Risk management", "ISO 27001", "Leadership"],
+    "scoring": {
+      "croissance_2030": 88,
+      "tension_recrutement": 90,
+      "remuneration": 95,
+      "resilience_automatisation": 95,
+      "pertinence_ia_numerique": 82,
+      "reconnaissance_certification": 90
+    }
+  },
+  "developpeur_fullstack": {
+    "nom": "Développeur Fullstack",
+    "categorie": "dev_web_mobile",
+    "emoji": "💻",
+    "description": "Maîtrise frontend et backend, stack JavaScript moderne (React/Next + Node) ou Python. Polyvalence très appréciée.",
+    "salaire_min": 40000,
+    "salaire_max": 75000,
+    "competences_cles": ["React/Next.js", "Node.js", "TypeScript", "PostgreSQL", "Docker"],
+    "scoring": {
+      "croissance_2030": 80,
+      "tension_recrutement": 78,
+      "remuneration": 72,
+      "resilience_automatisation": 70,
+      "pertinence_ia_numerique": 85,
+      "reconnaissance_certification": 82
+    }
+  },
+  "developpeur_frontend": {
+    "nom": "Développeur Frontend",
+    "categorie": "dev_web_mobile",
+    "emoji": "🎨",
+    "description": "Se concentre sur l'expérience utilisateur et l'interface. React, Vue, UI/UX. Automatisation IA plus forte sur ce rôle.",
+    "salaire_min": 38000,
+    "salaire_max": 65000,
+    "competences_cles": ["React", "Vue", "TypeScript", "Tailwind", "Figma"],
+    "scoring": {
+      "croissance_2030": 72,
+      "tension_recrutement": 72,
+      "remuneration": 65,
+      "resilience_automatisation": 55,
+      "pertinence_ia_numerique": 80,
+      "reconnaissance_certification": 80
+    }
+  },
+  "developpeur_backend": {
+    "nom": "Développeur Backend",
+    "categorie": "dev_web_mobile",
+    "emoji": "⚙️",
+    "description": "Construit les APIs, services et bases de données. Go, Python, Rust, Java. Métier cœur, moins impacté par l'IA grand public.",
+    "salaire_min": 42000,
+    "salaire_max": 80000,
+    "competences_cles": ["Python/Go/Java", "PostgreSQL", "REST/GraphQL", "Microservices"],
+    "scoring": {
+      "croissance_2030": 78,
+      "tension_recrutement": 80,
+      "remuneration": 75,
+      "resilience_automatisation": 72,
+      "pertinence_ia_numerique": 80,
+      "reconnaissance_certification": 82
+    }
+  },
+  "developpeur_mobile": {
+    "nom": "Développeur Mobile",
+    "categorie": "dev_web_mobile",
+    "emoji": "📱",
+    "description": "iOS (Swift) / Android (Kotlin) / React Native / Flutter. Marché stable avec différenciation forte entre profils natifs et cross-platform.",
+    "salaire_min": 42000,
+    "salaire_max": 72000,
+    "competences_cles": ["Swift/Kotlin", "Flutter", "React Native", "Mobile UX"],
+    "scoring": {
+      "croissance_2030": 72,
+      "tension_recrutement": 70,
+      "remuneration": 70,
+      "resilience_automatisation": 68,
+      "pertinence_ia_numerique": 75,
+      "reconnaissance_certification": 82
+    }
+  },
+  "cloud_architect": {
+    "nom": "Cloud Architect",
+    "categorie": "cloud_devops",
+    "emoji": "☁️",
+    "description": "Conçoit des architectures cloud AWS/Azure/GCP scalables et sécurisées. Rôle sénior ultra-valorisé.",
+    "salaire_min": 65000,
+    "salaire_max": 130000,
+    "competences_cles": ["AWS/Azure/GCP", "Terraform", "Kubernetes", "Network", "FinOps"],
+    "scoring": {
+      "croissance_2030": 92,
+      "tension_recrutement": 93,
+      "remuneration": 95,
+      "resilience_automatisation": 95,
+      "pertinence_ia_numerique": 90,
+      "reconnaissance_certification": 90
+    }
+  },
+  "devops_engineer": {
+    "nom": "DevOps Engineer",
+    "categorie": "cloud_devops",
+    "emoji": "🔄",
+    "description": "Automatise les déploiements, CI/CD, infrastructure-as-code. Pilier de toute équipe tech moderne.",
+    "salaire_min": 48000,
+    "salaire_max": 85000,
+    "competences_cles": ["Kubernetes", "Docker", "Terraform", "GitLab CI", "Ansible", "Linux"],
+    "scoring": {
+      "croissance_2030": 88,
+      "tension_recrutement": 88,
+      "remuneration": 82,
+      "resilience_automatisation": 85,
+      "pertinence_ia_numerique": 85,
+      "reconnaissance_certification": 85
+    }
+  },
+  "site_reliability_engineer": {
+    "nom": "Site Reliability Engineer",
+    "categorie": "cloud_devops",
+    "emoji": "📊",
+    "description": "Garantit fiabilité, performance et observabilité des systèmes critiques. Rôle inspiré du modèle Google, très valorisé.",
+    "salaire_min": 55000,
+    "salaire_max": 100000,
+    "competences_cles": ["Observability", "SLO/SLI", "Incident Management", "Kubernetes", "Golang"],
+    "scoring": {
+      "croissance_2030": 88,
+      "tension_recrutement": 90,
+      "remuneration": 88,
+      "resilience_automatisation": 92,
+      "pertinence_ia_numerique": 85,
+      "reconnaissance_certification": 80
+    }
+  },
+  "growth_hacker": {
+    "nom": "Growth Hacker",
+    "categorie": "marketing_digital",
+    "emoji": "🚀",
+    "description": "Utilise data + tech + marketing pour générer de la croissance rapide. Profil hybride très valorisé en startup.",
+    "salaire_min": 38000,
+    "salaire_max": 70000,
+    "competences_cles": ["A/B Testing", "SQL", "No-code", "Automation", "Content", "AI tools"],
+    "scoring": {
+      "croissance_2030": 75,
+      "tension_recrutement": 70,
+      "remuneration": 68,
+      "resilience_automatisation": 65,
+      "pertinence_ia_numerique": 88,
+      "reconnaissance_certification": 72
+    }
+  },
+  "seo_specialist": {
+    "nom": "SEO Specialist",
+    "categorie": "marketing_digital",
+    "emoji": "🔎",
+    "description": "Optimise la visibilité web dans un contexte bouleversé par l'IA générative (SGE, ChatGPT search, Perplexity).",
+    "salaire_min": 32000,
+    "salaire_max": 55000,
+    "competences_cles": ["Semrush/Ahrefs", "Technical SEO", "GenAI SEO", "Content", "Analytics"],
+    "scoring": {
+      "croissance_2030": 62,
+      "tension_recrutement": 55,
+      "remuneration": 55,
+      "resilience_automatisation": 50,
+      "pertinence_ia_numerique": 82,
+      "reconnaissance_certification": 72
+    }
+  },
+  "data_marketing_manager": {
+    "nom": "Data Marketing Manager",
+    "categorie": "marketing_digital",
+    "emoji": "📈",
+    "description": "Pilote le marketing via données et IA : attribution, segmentation, CRM, automation. Métier hybride en forte demande.",
+    "salaire_min": 45000,
+    "salaire_max": 80000,
+    "competences_cles": ["Analytics", "CRM", "SQL", "Marketing automation", "Attribution"],
+    "scoring": {
+      "croissance_2030": 80,
+      "tension_recrutement": 75,
+      "remuneration": 72,
+      "resilience_automatisation": 78,
+      "pertinence_ia_numerique": 90,
+      "reconnaissance_certification": 80
+    }
+  },
+  "ux_designer": {
+    "nom": "UX Designer",
+    "categorie": "design_ux",
+    "emoji": "🖌️",
+    "description": "Conçoit l'expérience utilisateur de produits numériques. Combiner empathie, recherche utilisateur et design system.",
+    "salaire_min": 38000,
+    "salaire_max": 70000,
+    "competences_cles": ["Figma", "Research", "Prototyping", "Design systems", "AI tools"],
+    "scoring": {
+      "croissance_2030": 75,
+      "tension_recrutement": 70,
+      "remuneration": 68,
+      "resilience_automatisation": 68,
+      "pertinence_ia_numerique": 80,
+      "reconnaissance_certification": 78
+    }
+  },
+  "motion_designer": {
+    "nom": "Motion Designer",
+    "categorie": "design_ux",
+    "emoji": "🎬",
+    "description": "Crée animations et vidéos pour produits et marques. Bouleversé par l'IA générative (Runway, Sora), opportunité si adaptation.",
+    "salaire_min": 30000,
+    "salaire_max": 55000,
+    "competences_cles": ["After Effects", "Cinema 4D", "Runway/Sora", "Illustration"],
+    "scoring": {
+      "croissance_2030": 60,
+      "tension_recrutement": 55,
+      "remuneration": 55,
+      "resilience_automatisation": 45,
+      "pertinence_ia_numerique": 75,
+      "reconnaissance_certification": 70
+    }
+  },
+  "electricien": {
+    "nom": "Électricien",
+    "categorie": "metiers_manuels",
+    "emoji": "⚡",
+    "description": "Très tendu, boosté par la transition énergétique (bornes VE, photovoltaïque, rénovation). Non délocalisable et très résilient à l'IA.",
+    "salaire_min": 25000,
+    "salaire_max": 45000,
+    "competences_cles": ["Installation électrique", "Domotique", "VE", "Photovoltaïque", "NFC 15-100"],
+    "scoring": {
+      "croissance_2030": 88,
+      "tension_recrutement": 95,
+      "remuneration": 45,
+      "resilience_automatisation": 95,
+      "pertinence_ia_numerique": 30,
+      "reconnaissance_certification": 82
+    }
+  },
+  "plombier_chauffagiste": {
+    "nom": "Plombier Chauffagiste",
+    "categorie": "metiers_manuels",
+    "emoji": "🔧",
+    "description": "Pilier de la rénovation énergétique (pompes à chaleur, MaPrimeRénov'). Pénurie majeure et durable.",
+    "salaire_min": 25000,
+    "salaire_max": 45000,
+    "competences_cles": ["Chauffage", "Pompes à chaleur", "Sanitaire", "Gaz"],
+    "scoring": {
+      "croissance_2030": 85,
+      "tension_recrutement": 95,
+      "remuneration": 42,
+      "resilience_automatisation": 95,
+      "pertinence_ia_numerique": 25,
+      "reconnaissance_certification": 82
+    }
+  },
+  "couvreur": {
+    "nom": "Couvreur",
+    "categorie": "metiers_manuels",
+    "emoji": "🏠",
+    "description": "Métier en extrême pénurie, indispensable dans la rénovation. Risque d'automatisation très faible.",
+    "salaire_min": 24000,
+    "salaire_max": 42000,
+    "competences_cles": ["Toiture", "Étanchéité", "Isolation", "Zinguerie"],
+    "scoring": {
+      "croissance_2030": 78,
+      "tension_recrutement": 92,
+      "remuneration": 38,
+      "resilience_automatisation": 95,
+      "pertinence_ia_numerique": 20,
+      "reconnaissance_certification": 78
+    }
+  },
+  "aide_soignant": {
+    "nom": "Aide-soignant",
+    "categorie": "sante_social",
+    "emoji": "🩺",
+    "description": "Secteur en tension extrême (vieillissement démographique). CPF utilisable pour reconversion via VAE ou formation DEAS.",
+    "salaire_min": 22000,
+    "salaire_max": 32000,
+    "competences_cles": ["Soins", "Empathie", "Ergonomie", "Protocoles hygiène"],
+    "scoring": {
+      "croissance_2030": 82,
+      "tension_recrutement": 95,
+      "remuneration": 28,
+      "resilience_automatisation": 90,
+      "pertinence_ia_numerique": 30,
+      "reconnaissance_certification": 82
+    }
+  },
+  "infirmier": {
+    "nom": "Infirmier·e (IDE)",
+    "categorie": "sante_social",
+    "emoji": "💉",
+    "description": "Pénurie massive, priorité nationale. CPF éligible via parcours d'accès aux études d'infirmier.",
+    "salaire_min": 28000,
+    "salaire_max": 48000,
+    "competences_cles": ["Soins techniques", "Urgences", "Gestion équipe", "Pharmacologie"],
+    "scoring": {
+      "croissance_2030": 85,
+      "tension_recrutement": 95,
+      "remuneration": 48,
+      "resilience_automatisation": 92,
+      "pertinence_ia_numerique": 50,
+      "reconnaissance_certification": 92
+    }
+  },
+  "comptable": {
+    "nom": "Comptable",
+    "categorie": "permis_entreprise",
+    "emoji": "📚",
+    "description": "Métier fortement impacté par l'automatisation et l'IA (saisie, rapprochements). Les profils conseil et analyse s'en sortent mieux.",
+    "salaire_min": 28000,
+    "salaire_max": 48000,
+    "competences_cles": ["Sage/Cegid", "Fiscal", "Paie", "IA comptable", "Conseil"],
+    "scoring": {
+      "croissance_2030": 40,
+      "tension_recrutement": 55,
+      "remuneration": 45,
+      "resilience_automatisation": 30,
+      "pertinence_ia_numerique": 50,
+      "reconnaissance_certification": 82
+    }
+  },
+  "secretaire_assistant": {
+    "nom": "Secrétaire / Assistant administratif",
+    "categorie": "permis_entreprise",
+    "emoji": "📝",
+    "description": "Métier en déclin fort, largement automatisé par l'IA (planning, mails, documents). Score avenir faible pour ce segment.",
+    "salaire_min": 22000,
+    "salaire_max": 35000,
+    "competences_cles": ["Bureautique", "Organisation", "Communication", "Outils IA"],
+    "scoring": {
+      "croissance_2030": 25,
+      "tension_recrutement": 45,
+      "remuneration": 28,
+      "resilience_automatisation": 20,
+      "pertinence_ia_numerique": 50,
+      "reconnaissance_certification": 72
+    }
+  }
+}
