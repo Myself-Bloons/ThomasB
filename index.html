@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boussole CPF · Formations & métiers d'avenir 2026</title>
+<meta name="description" content="Répertoire curé des formations CPF accessibles en France, classées par potentiel d'avenir et de qualité. Focus IA, data, cyber, santé, BTP, transition écologique.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand">
+      <span class="logo">◎</span>
+      <div>
+        <h1>Boussole CPF</h1>
+        <p class="tagline">Quelle formation CPF choisir en France pour un métier d'avenir&nbsp;?<br>Dataset curé, scoring multi-critères, focus IA.</p>
+      </div>
+    </div>
+
+    <div class="kpis" id="kpis">
+      <div class="kpi"><span class="kpi-value" id="kpi-count">—</span><span class="kpi-label">formations répertoriées</span></div>
+      <div class="kpi"><span class="kpi-value" id="kpi-avenir">—</span><span class="kpi-label">score avenir moyen /5</span></div>
+      <div class="kpi"><span class="kpi-value" id="kpi-top">—</span><span class="kpi-label">catégorie la plus porteuse</span></div>
+      <div class="kpi"><span class="kpi-value" id="kpi-salaire">—</span><span class="kpi-label">salaire médian estimé (k€)</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="controls" aria-label="Filtres et tri">
+  <div class="controls-inner">
+    <input id="q" type="search" placeholder="🔍 Rechercher un métier, un certificateur, une techno…" autocomplete="off">
+
+    <select id="cat" aria-label="Catégorie">
+      <option value="">Toutes catégories</option>
+    </select>
+
+    <select id="niveau" aria-label="Niveau de certification">
+      <option value="">Tous niveaux</option>
+      <option value="RNCP 7">RNCP 7 (Bac+5)</option>
+      <option value="RNCP 6">RNCP 6 (Bac+3/4)</option>
+      <option value="RNCP 5">RNCP 5 (Bac+2)</option>
+      <option value="RNCP 3">RNCP 3 (CAP)</option>
+      <option value="RS">Répertoire spécifique</option>
+    </select>
+
+    <label class="range">Prix max : <output id="prix-out">20&nbsp;000&nbsp;€</output>
+      <input id="prix" type="range" min="500" max="20000" step="500" value="20000">
+    </label>
+
+    <select id="tri" aria-label="Tri">
+      <option value="avenir">Tri : potentiel d'avenir</option>
+      <option value="qualite">Tri : qualité</option>
+      <option value="prix">Tri : prix croissant</option>
+      <option value="salaire">Tri : salaire max décroissant</option>
+    </select>
+
+    <button id="reset" type="button" class="reset">Réinitialiser</button>
+  </div>
+</nav>
+
+<main>
+  <section class="results" id="results" aria-live="polite">
+    <div class="results-meta"><span id="count">…</span></div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Aucune formation ne correspond à ces critères.</p>
+  </section>
+
+  <section class="insights-section">
+    <h2>Insights macro — marché 2026 & horizon 2030</h2>
+    <p class="section-lead">Quelques signaux clés pour choisir une formation CPF en connaissance de cause, issus du BMO France Travail 2026, de la DARES « Métiers 2030 » et des grilles de salaires 2026.</p>
+    <div class="insights-grid" id="insights-grid"></div>
+  </section>
+
+  <section class="methodo">
+    <h2>Méthodologie du scoring</h2>
+    <div id="methodologie"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <strong>Boussole CPF</strong> · mis à jour avril 2026 · dataset curé de ~75 formations CPF (RNCP / RS).
+      <br>Projet statique, aucun tracking, aucune affiliation.
+    </div>
+    <details>
+      <summary>Sources principales</summary>
+      <ul>
+        <li><a href="https://statistiques.francetravail.org/bmo" target="_blank" rel="noopener">France Travail — Enquête BMO 2026</a></li>
+        <li><a href="https://dares.travail-emploi.gouv.fr/dossier/les-metiers-en-2030" target="_blank" rel="noopener">DARES — Les métiers en 2030</a></li>
+        <li><a href="https://www.francetravail.fr/actualites/le-dossier/les-metiers-de-demain/85-des-emplois-de-2030-nexistent.html" target="_blank" rel="noopener">France Travail — Travailler en 2030</a></li>
+        <li><a href="https://www.service-public.gouv.fr/particuliers/actualites/A18831" target="_blank" rel="noopener">Service-Public.fr — Évolutions CPF 2026</a></li>
+        <li><a href="https://www.factoriel.fr/grille-salaire-data-ia-2026/" target="_blank" rel="noopener">Factoriel — Grille salaires Data &amp; IA 2026</a></li>
+        <li><a href="https://www.jedha.co/financement-formations/les-15-meilleures-formations-eligibles-au-cpf" target="_blank" rel="noopener">Jedha — 15 meilleures formations CPF 2026</a></li>
+        <li><a href="https://www.jedha.co/formation-ia/les-10-meilleures-formations-ia-eligibles-au-cpf-en-2025" target="_blank" rel="noopener">Jedha — 10 meilleures formations IA CPF 2026</a></li>
+        <li><a href="https://datascientest.com/formation-data-scientist" target="_blank" rel="noopener">DataScientest — Data Scientist (MINES Paris – PSL)</a></li>
+        <li><a href="https://openclassrooms.com/fr/paths/1047-data-scientist-machine-learning" target="_blank" rel="noopener">OpenClassrooms — Data Scientist ML</a></li>
+        <li><a href="https://exed.polytechnique.edu/formations/data/IA/ia-generative" target="_blank" rel="noopener">X Exed — IA générative</a></li>
+        <li><a href="https://www.moncompteformation.gouv.fr/" target="_blank" rel="noopener">moncompteformation.gouv.fr</a></li>
+      </ul>
+    </details>
+  </div>
+</footer>
+
+<!-- Modal détail -->
+<dialog id="modal" class="modal" aria-labelledby="modal-title">
+  <article id="modal-content"></article>
+  <button class="modal-close" type="button" aria-label="Fermer">✕</button>
+</dialog>
+
+<script src="data.js"></script>
+<script src="insights.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
